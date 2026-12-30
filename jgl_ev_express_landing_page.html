@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="my" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JGL EV Express (YGN ⇄ TGU) | Toyota bZ3X EV ခရီးစဉ်</title>
+
+    <!-- Primary SEO Meta Tags -->
+    <meta name="description" content="ရန်ကုန် ⇄ တောင်ငူ (YGN ⇄ TGU) နေ့စဉ် 5:00 AM / 12:00 PM Toyota bZ3X (EV 520) ဖြင့် Door-to-Door ပို့ဆောင်ပေးနေသော JGL EV Express။ နောက်ခန်း 60,000 MMK၊ အရှေ့ခန်း 70,000 MMK၊ Full Charter 250,000 MMK။ Viber / ဖုန်း 09 777 993 307။">
+    <meta name="keywords" content="JGL EV Express, ရန်ကုန် တောင်ငူ ကား, YGN TGU EV Taxi, Yangon Taungoo EV Express, Toyota bZ3X, Taungoo Highway Taxi, Door to Door EV, 09777993307">
+    <meta name="author" content="JGL EV Express">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#059669">
+    <link rel="canonical" href="https://jglevexpress.netlify.app/">
+
+    <!-- Open Graph / Facebook / Viber Link Preview Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="my_MM">
+    <meta property="og:site_name" content="JGL EV Express">
+    <meta property="og:title" content="JGL EV Express (YGN ⇄ TGU) | Toyota bZ3X EV ခရီးစဉ်">
+    <meta property="og:description" content="ရန်ကုန် ⇄ တောင်ငူ နေ့စဉ် 5:00 AM / 12:00 PM Toyota bZ3X (EV) Door-to-Door ခရီးစဉ်။ နောက်ခန်း 60,000 MMK၊ အရှေ့ခန်း 70,000 MMK၊ ကားတစ်စီးလုံး 250,000 MMK။ Booking: 09 777 993 307။">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JGL EV Express (YGN ⇄ TGU) | Toyota bZ3X EV ခရီးစဉ်">
+    <meta name="twitter:description" content="ရန်ကုန် ⇄ တောင်ငူ နေ့စဉ် 5:00 AM / 12:00 PM Toyota bZ3X (EV) Door-to-Door ခရီးစဉ်။ နောက်ခန်း 60,000 MMK၊ အရှေ့ခန်း 70,000 MMK၊ Full Charter 250,000 MMK။">
+
+    <!-- JSON-LD Structured Data (LocalBusiness / TaxiService) for Google Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "JGL EV Express (YGN ⇄ TGU)",
+      "description": "ရန်ကုန် ⇄ တောင်ငူ နေ့စဉ် 5:00 AM နှင့် 12:00 PM Toyota bZ3X (EV 520) ကားသစ်များဖြင့် Door-to-Door ပို့ဆောင်ပေးသော EV ခရီးစဉ်ဝန်ဆောင်မှု။",
+      "telephone": "+959777993307",
+      "priceRange": "60000 MMK - 250000 MMK",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Yangon"
+        },
+        {
+          "@type": "City",
+          "name": "Taungoo"
+        }
+      ],
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "JGL EV Express",
+        "telephone": "+959777993307",
+        "openingHours": "Mo-Su 05:00-20:00",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Yangon",
+          "addressCountry": "MM"
+        }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "နောက်ခန်း (Rear Seat)",
+          "price": "60000",
+          "priceCurrency": "MMK"
+        },
+        {
+          "@type": "Offer",
+          "name": "အရှေ့ခန်း (Front Seat)",
+          "price": "70000",
+          "priceCurrency": "MMK"
+        },
+        {
+          "@type": "Offer",
+          "name": "ကားတစ်စီးလုံး (Full Charter)",
+          "price": "250000",
+          "priceCurrency": "MMK"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Myanmar & Padauk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@300;400;500;600;700;800&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Myanmar"', '"Padauk"', 'sans-serif'],
+                    },
+                    colors: {
+                        ev: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        viber: '#7360f2'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Myanmar', 'Padauk', sans-serif;
+            line-height: 1.7;
+        }
+        /* Subtle animated gradient for hero accent */
+        .hero-gradient {
+            background: radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.14) 0%, rgba(255, 255, 255, 0) 55%),
+                        radial-gradient(circle at 10% 80%, rgba(13, 148, 136, 0.10) 0%, rgba(255, 255, 255, 0) 50%);
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.7s ease-out both;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Toast animation */
+        #toast {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- 1. Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+            <!-- Brand -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ev-600 to-teal-600 text-white flex items-center justify-center shadow-md shadow-ev-600/20 group-hover:scale-105 transition-transform">
+                    <i data-lucide="zap" class="w-5 h-5 fill-current"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">JGL EV Express</span>
+                    <span class="block text-[11px] font-semibold text-ev-700 tracking-wide">YGN ⇄ TGU</span>
+                </div>
+            </a>
+
+            <!-- Nav Actions -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#pricing" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+                    ဈေးနှုန်းများ
+                </a>
+                <a href="tel:09777993307" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+                    <i data-lucide="phone" class="w-4 h-4 text-ev-600"></i>
+                    09 777 993 307
+                </a>
+                <a href="tel:09777993307" aria-label="Call 09 777 993 307" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 text-ev-700 active:scale-95 transition">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                </a>
+                <a href="#booking" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-ev-600 hover:bg-ev-700 text-white text-sm font-semibold shadow-sm shadow-ev-600/25 active:scale-95 transition">
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    <span>Booking တင်မယ်</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="relative bg-white hero-gradient border-b border-slate-100 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 grid lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Content -->
+            <div class="lg:col-span-7 space-y-6 fade-in-up">
+                <!-- Badges -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ev-50 border border-ev-200 text-ev-800 text-xs font-semibold">
+                        <i data-lucide="clock" class="w-3.5 h-3.5 text-ev-600"></i>
+                        နေ့စဉ် 5:00 AM | 12:00 PM
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold">
+                        <i data-lucide="battery-charging" class="w-3.5 h-3.5 text-teal-600"></i>
+                        Toyota bZ3X EV 520
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-600"></i>
+                        Door-to-Door
+                    </span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-[1.85] tracking-tight">
+                    <span class="block">ရန်ကုန် <span class="text-ev-600">⇄</span> တောင်ငူ</span>
+                    <span class="block mt-2">အဆင့်မြင့် <span class="bg-gradient-to-r from-ev-600 to-teal-600 bg-clip-text text-transparent">EV ခရီးစဉ်</span></span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                    Toyota bZ3X (EV) ကားသစ်ကြီးများဖြင့် သက်တောင့်သက်သာ၊ အန္တရာယ်ကင်းစွာ Door-to-Door ပို့ဆောင်ပေးနေပါသည်။
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <a href="viber://chat?number=+959777993307" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#7360f2] hover:bg-[#5f4be0] text-white font-semibold shadow-lg shadow-[#7360f2]/25 active:scale-[0.98] transition text-center">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Viber ဖြင့် Booking တင်ရန်</span>
+                    </a>
+                    <a href="tel:09777993307" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-ev-600 hover:bg-ev-700 text-white font-semibold shadow-lg shadow-ev-600/20 active:scale-[0.98] transition text-center">
+                        <i data-lucide="phone-call" class="w-5 h-5"></i>
+                        <span>ဖုန်းဆက်ရန် (09 777 993 307)</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Visual Card (EV Illustration / Route Summary) -->
+            <div class="lg:col-span-5 fade-in-up" style="animation-delay: 0.12s;">
+                <div class="relative rounded-3xl bg-gradient-to-br from-ev-800 via-ev-900 to-slate-900 p-6 sm:p-8 text-white shadow-2xl shadow-ev-900/20 overflow-hidden">
+                    <!-- Decorative glow -->
+                    <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-ev-500/20 blur-2xl"></div>
+                    <div class="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-teal-400/20 blur-2xl"></div>
+
+                    <div class="relative space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-ev-200 bg-white/10 px-3 py-1 rounded-full">100% Electric Vehicle</span>
+                            <i data-lucide="leaf" class="w-5 h-5 text-ev-300"></i>
+                        </div>
+
+                        <!-- Inline SVG Minimal EV Car Graphic -->
+                        <div class="py-2 flex justify-center">
+                            <svg viewBox="0 0 320 120" class="w-full max-w-[260px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="160" cy="102" rx="125" ry="8" fill="#10b981" fill-opacity="0.22"/>
+                                <path d="M40 82 L58 48 C65 34 80 28 98 28 L202 28 C222 28 242 40 256 56 L282 64 C292 67 298 76 298 84 L298 88 C298 92 294 95 290 95 L48 95 C42 95 38 90 38 86 Z" fill="#ecfdf5" fill-opacity="0.12" stroke="#34d399" stroke-width="2.5"/>
+                                <path d="M84 52 L100 35 L196 35 L226 52 Z" fill="#34d399" fill-opacity="0.22" stroke="#6ee7b7" stroke-width="1.5"/>
+                                <circle cx="96" cy="92" r="16" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+                                <circle cx="96" cy="92" r="6" fill="#a7f3d0"/>
+                                <circle cx="242" cy="92" r="16" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+                                <circle cx="242" cy="92" r="6" fill="#a7f3d0"/>
+                                <path d="M278 68 L294 72 L292 78 L274 75 Z" fill="#a7f3d0"/>
+                                <path d="M162 48 L152 63 H164 L156 76" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="text-center">
+                            <h2 class="text-xl font-bold tracking-tight">Toyota bZ3X (EV 520)</h2>
+                            <p class="text-sm text-ev-100/80 mt-1">ဆိတ်ငြိမ်၊ သက်တောင့်သက်သာနှင့် သန့်ရှင်းသော EV ခရီးစဉ်</p>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
+                            <div class="bg-white/5 rounded-2xl p-3 text-center">
+                                <div class="text-xs text-ev-200">မနက်ပိုင်း</div>
+                                <div class="text-lg font-bold mt-0.5">5:00 AM</div>
+                            </div>
+                            <div class="bg-white/5 rounded-2xl p-3 text-center">
+                                <div class="text-xs text-ev-200">နေ့လယ်ပိုင်း</div>
+                                <div class="text-lg font-bold mt-0.5">12:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Daily Schedule & Services Section -->
+    <section id="services" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+        <!-- Section Title -->
+        <div class="text-center max-w-2xl mx-auto space-y-2">
+            <span class="text-ev-600 font-semibold text-sm tracking-wide uppercase">Schedule & Services</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">နေ့စဉ် ထွက်ခွာချိန်နှင့် ဝန်ဆောင်မှုများ</h2>
+            <p class="text-slate-600 text-sm sm:text-base">ရန်ကုန်နှင့် တောင်ငူ အသွားအပြန် နေ့စဉ် ပုံမှန်ပြေးဆွဲပေးနေပါသည်။</p>
+        </div>
+
+        <!-- Departure Times Banner Card -->
+        <div class="bg-white rounded-3xl border border-slate-200/80 shadow-sm p-6 sm:p-8">
+            <div class="grid md:grid-cols-2 gap-6 divide-y md:divide-y-0 md:divide-x divide-slate-100">
+                <!-- YGN to TGU -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 md:pb-0 md:pr-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ev-50 text-ev-700 flex items-center justify-center shrink-0">
+                            <i data-lucide="arrow-right-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">ရန်ကုန် → တောင်ငူ</h3>
+                            <p class="text-xs text-slate-500">YGN → TGU (နေ့စဉ်)</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="px-3.5 py-2 rounded-xl bg-ev-600 text-white font-bold text-sm shadow-sm">5:00 AM</span>
+                        <span class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-bold text-sm shadow-sm">12:00 PM</span>
+                    </div>
+                </div>
+
+                <!-- TGU to YGN -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 md:pt-0 md:pl-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center shrink-0">
+                            <i data-lucide="arrow-left-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">တောင်ငူ → ရန်ကုန်</h3>
+                            <p class="text-xs text-slate-500">TGU → YGN (နေ့စဉ်)</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="px-3.5 py-2 rounded-xl bg-ev-600 text-white font-bold text-sm shadow-sm">5:00 AM</span>
+                        <span class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-bold text-sm shadow-sm">12:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 Service Cards -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Single Seat -->
+            <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-ev-200 transition group">
+                <div class="w-12 h-12 rounded-2xl bg-ev-50 text-ev-600 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                    <i data-lucide="armchair" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Single Seat (ခုံချင်း)</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    လူတစ်ဦးချင်း သက်တောင့်သက်သာ စီးနင်းရန်။ ကြိုတင်ခုံရွေးချယ်ပြီး Door-to-Door စီးနင်းနိုင်ပါသည်။
+                </p>
+            </div>
+
+            <!-- Full Charter -->
+            <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-ev-200 transition group">
+                <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                    <i data-lucide="car-front" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Full Charter (ကားတစ်စီးလုံး)</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    မိသားစု/အဖွဲ့လိုက် အပြတ်ငှားရမ်းရန်။ မိမိစိတ်ကြိုက်အချိန်နှင့် လမ်းကြောင်းအတိုင်း သီးသန့်ငှားရမ်းနိုင်ပါသည်။
+                </p>
+            </div>
+
+            <!-- Parcel Delivery -->
+            <div class="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-ev-200 transition group sm:col-span-2 lg:col-span-1">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                    <i data-lucide="package" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">Parcel Delivery (တန်ဆာ/ပါဆယ်)</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                    လျင်မြန်လုံခြုံသော ပစ္စည်းပို့ဆောင်ရေး။ ရန်ကုန် ⇄ တောင်ငူ အမြန်ပါဆယ်များကို စိတ်ချစွာ အပ်နှံနိုင်ပါသည်။
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.5 Dedicated Pricing Section -->
+    <section id="pricing" class="py-14 sm:py-20 bg-ev-50/40 border-t border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+            <div class="text-center max-w-2xl mx-auto space-y-2">
+                <span class="text-ev-600 font-semibold text-sm tracking-wide uppercase">Pricing</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">ဈေးနှုန်းများ</h2>
+                <p class="text-slate-600 text-sm sm:text-base">မိမိနှစ်သက်ရာ ခုံအမျိုးအစားကို ရွေးချယ်ပြီး တိုက်ရိုက် Booking တင်နိုင်ပါသည်။</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+                <!-- Card 1: Rear Seat -->
+                <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-ev-200 transition flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-11 h-11 rounded-2xl bg-ev-50 text-ev-600 flex items-center justify-center">
+                                <i data-lucide="armchair" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900">နောက်ခန်း (Rear Seat)</h3>
+                            <div class="mt-2 flex items-baseline gap-1.5">
+                                <span class="text-3xl font-extrabold text-ev-700">60,000 MMK</span>
+                                <span class="text-sm font-medium text-slate-500">/ တစ်ဦး</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-600 pt-2 border-t border-slate-100">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-ev-600 shrink-0 mt-1"></i>
+                                <span>Door-to-Door ပါဝင်၊ ၁ ဦး အထုပ် ၁ ထုပ်</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" data-service="နောက်ခန်း (Rear Seat) - 60,000 MMK" class="select-pricing-btn mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ev-50 hover:bg-ev-600 text-ev-700 hover:text-white font-semibold text-sm transition active:scale-[0.98]">
+                        <span>ရွေးချယ်မည်</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- Card 2: Front Seat (Highlighted) -->
+                <div class="bg-white rounded-3xl border-2 border-ev-500 p-6 sm:p-7 shadow-lg shadow-ev-600/10 hover:shadow-xl transition flex flex-col justify-between relative">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="w-11 h-11 rounded-2xl bg-ev-600 text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="star" class="w-5 h-5"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-ev-50 border border-ev-200 text-ev-700 text-xs font-bold">
+                                လူကြိုက်များ
+                            </span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900">အရှေ့ခန်း (Front Seat)</h3>
+                            <div class="mt-2 flex items-baseline gap-1.5">
+                                <span class="text-3xl font-extrabold text-ev-700">70,000 MMK</span>
+                                <span class="text-sm font-medium text-slate-500">/ တစ်ဦး</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-600 pt-2 border-t border-slate-100">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-ev-600 shrink-0 mt-1"></i>
+                                <span>ရှေ့ခန်း ကျယ်ကျယ်ဝန်းဝန်း၊ Door-to-Door ပါဝင်</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" data-service="အရှေ့ခန်း (Front Seat) - 70,000 MMK" class="select-pricing-btn mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ev-600 hover:bg-ev-700 text-white font-semibold text-sm shadow-md shadow-ev-600/20 transition active:scale-[0.98]">
+                        <span>ရွေးချယ်မည်</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- Card 3: Full Charter -->
+                <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-teal-200 transition flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-11 h-11 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center">
+                                <i data-lucide="car-front" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-slate-900">ကားတစ်စီးလုံး (Full Charter)</h3>
+                            <div class="mt-2 flex items-baseline gap-1.5">
+                                <span class="text-3xl font-extrabold text-teal-700">250,000 MMK</span>
+                                <span class="text-sm font-medium text-slate-500">/ တစ်စီးလုံး</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-600 pt-2 border-t border-slate-100">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-600 shrink-0 mt-1"></i>
+                                <span>မိသားစု/အဖွဲ့လိုက် သီးသန့်၊ မိမိစိတ်ကြိုက်အချိန်</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" data-service="Full Charter (ကားတစ်စီးလုံး) - 250,000 MMK" class="select-pricing-btn mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-teal-50 hover:bg-teal-600 text-teal-700 hover:text-white font-semibold text-sm transition active:scale-[0.98]">
+                        <span>ရွေးချယ်မည်</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Vehicle & Policy Section -->
+    <section class="py-14 sm:py-20 bg-white border-y border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-start">
+            <!-- Vehicle Highlights -->
+            <div class="lg:col-span-7 space-y-6">
+                <div>
+                    <span class="text-ev-600 font-semibold text-sm tracking-wide uppercase">Our Fleet</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Toyota bZ3X (EV) ၏ အားသာချက်များ</h2>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-white text-ev-600 shadow-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="volume-x" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">ဆိတ်ငြိမ်အေးချမ်းမှု</h4>
+                            <p class="text-xs text-slate-600 mt-1">အင်ဂျင်သံနှင့် တုန်ခါမှုမရှိဘဲ ခရီးစဉ်တစ်လျှောက် အေးချမ်းစွာ အနားယူနိုင်ပါသည်။</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-white text-ev-600 shadow-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="maximize-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">ကျယ်ဝန်းသော အတွင်းခန်း</h4>
+                            <p class="text-xs text-slate-600 mt-1">ခြေဆန့်လက်ဆန့် သက်တောင့်သက်သာရှိပြီး မိသားစုနှင့်အတူ ကျယ်ကျယ်ဝန်းဝန်း စီးနင်းနိုင်ပါသည်။</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-white text-ev-600 shadow-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="snowflake" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">အဲယားကွန်းအေးမြမှု</h4>
+                            <p class="text-xs text-slate-600 mt-1">လမ်းခရီးတစ်လျှောက် အပူဒဏ်ကင်းစင်ပြီး လန်းဆန်းအေးမြစေပါသည်။</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-white text-ev-600 shadow-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="shield-check" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">ဘေးကင်းလုံခြုံရေး</h4>
+                            <p class="text-xs text-slate-600 mt-1">ကျွမ်းကျင်ယာဉ်မောင်းများနှင့် စနစ်တကျ စစ်ဆေးထားသော ကားသစ်များဖြင့် ပြေးဆွဲပါသည်။</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Policies Card -->
+            <div class="lg:col-span-5 bg-ev-50/70 rounded-3xl border border-ev-200/70 p-6 sm:p-7 space-y-5">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-ev-600 text-white flex items-center justify-center shrink-0">
+                        <i data-lucide="info" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900">သိထားသင့်သည့် စည်းကမ်းချက်များ</h3>
+                </div>
+
+                <ul class="space-y-4 text-sm text-slate-700">
+                    <li class="flex items-start gap-3">
+                        <span class="mt-0.5 w-6 h-6 rounded-full bg-ev-600/15 text-ev-700 flex items-center justify-center shrink-0 font-bold text-xs">၁</span>
+                        <span>ကြို/ပို့ မြို့နယ်အလိုက် <strong>Extra Charge</strong> ကွာခြားနိုင်ပါသည်။</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="mt-0.5 w-6 h-6 rounded-full bg-ev-600/15 text-ev-700 flex items-center justify-center shrink-0 font-bold text-xs">၂</span>
+                        <span>၁ ဦး <strong>အထုပ် (၁) ထုပ်</strong> ခွင့်ပြုပါသည် (ပို/ကြီးပါက တန်ဆာခ သီးသန့်ကျသင့်ပါမည်)။</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="mt-0.5 w-6 h-6 rounded-full bg-ev-600/15 text-ev-700 flex items-center justify-center shrink-0 font-bold text-xs">၃</span>
+                        <span>လမ်းခရီးတွင် <strong>EV Charging Station ရှိတဲ့ နေရာတွေမှာပဲ</strong> ရပ်နားပေးပါသည်။</span>
+                    </li>
+                </ul>
+
+                <div class="pt-3 border-t border-ev-200/60 text-xs text-ev-800 flex items-center gap-2">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-ev-600 shrink-0"></i>
+                    <span>အသေးစိတ် ဈေးနှုန်းနှင့် ခုံနေရာများကို Viber သို့မဟုတ် ဖုန်းဖြင့် အလွယ်တကူ မေးမြန်းနိုင်ပါသည်။</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Interactive Quick Booking Request Form -->
+    <section id="booking" class="py-14 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-xl mx-auto mb-8 space-y-2">
+            <span class="text-ev-600 font-semibold text-sm tracking-wide uppercase">Quick Booking</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">အမြန် Booking စာသား ထုတ်ယူရန်</h2>
+            <p class="text-slate-600 text-sm">အောက်ပါအချက်အလက်များကို ဖြည့်သွင်းပြီး Viber သို့ တိုက်ရိုက်ပေးပို့နိုင်ပါသည်။</p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xl shadow-slate-200/50 p-6 sm:p-8">
+            <form id="bookingForm" class="space-y-5">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <!-- Route -->
+                    <div>
+                        <label for="route" class="block text-sm font-semibold text-slate-700 mb-1.5">လမ်းကြောင်း</label>
+                        <select id="route" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                            <option value="YGN → TGU (ရန်ကုန် မှ တောင်ငူ)">YGN → TGU (ရန်ကုန် မှ တောင်ငူ)</option>
+                            <option value="TGU → YGN (တောင်ငူ မှ ရန်ကုန်)">TGU → YGN (တောင်ငူ မှ ရန်ကုန်)</option>
+                        </select>
+                    </div>
+
+                    <!-- Travel Date -->
+                    <div>
+                        <label for="travelDate" class="block text-sm font-semibold text-slate-700 mb-1.5">ခရီးသွားမည့်ရက်</label>
+                        <input type="date" id="travelDate" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                    </div>
+
+                    <!-- Departure Time -->
+                    <div>
+                        <label for="departureTime" class="block text-sm font-semibold text-slate-700 mb-1.5">ထွက်ခွာချိန်</label>
+                        <select id="departureTime" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                            <option value="5:00 AM (မနက်ပိုင်း)">5:00 AM (မနက်ပိုင်း)</option>
+                            <option value="12:00 PM (နေ့လယ်ပိုင်း)">12:00 PM (နေ့လယ်ပိုင်း)</option>
+                        </select>
+                    </div>
+
+                    <!-- Service Type -->
+                    <div>
+                        <label for="serviceType" class="block text-sm font-semibold text-slate-700 mb-1.5">ဝန်ဆောင်မှု / ခုံအမျိုးအစား</label>
+                        <select id="serviceType" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                            <option value="နောက်ခန်း (Rear Seat) - 60,000 MMK">နောက်ခန်း (Rear Seat) - 60,000 MMK</option>
+                            <option value="အရှေ့ခန်း (Front Seat) - 70,000 MMK">အရှေ့ခန်း (Front Seat) - 70,000 MMK</option>
+                            <option value="Full Charter (ကားတစ်စီးလုံး) - 250,000 MMK">Full Charter (ကားတစ်စီးလုံး) - 250,000 MMK</option>
+                        </select>
+                    </div>
+
+                    <!-- Passengers -->
+                    <div>
+                        <label for="pax" class="block text-sm font-semibold text-slate-700 mb-1.5">လူဦးရေ</label>
+                        <input type="number" id="pax" min="1" max="10" value="1" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                    </div>
+
+                    <!-- Township -->
+                    <div>
+                        <label for="township" class="block text-sm font-semibold text-slate-700 mb-1.5">ကြို/ပို့ မြို့နယ်</label>
+                        <input type="text" id="township" placeholder="ဥပမာ - မြောက်ဒဂုံ / တောင်ငူမြို့ထဲ" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                    </div>
+                </div>
+
+                <!-- Name & Phone -->
+                <div>
+                    <label for="customerContact" class="block text-sm font-semibold text-slate-700 mb-1.5">အမည်နှင့် ဖုန်းနံပါတ်</label>
+                    <input type="text" id="customerContact" placeholder="ဥပမာ - ကိုအောင်အောင် / 09xxxxxxxxx" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-ev-500 focus:ring-2 focus:ring-ev-500/20 outline-none transition">
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-gradient-to-r from-ev-600 to-teal-600 hover:from-ev-700 hover:to-teal-700 text-white font-bold text-base shadow-lg shadow-ev-600/25 active:scale-[0.99] transition">
+                    <i data-lucide="copy" class="w-5 h-5"></i>
+                    <span>Booking စာသား ထုတ်ယူမယ် / Viber သို့ ပို့မယ်</span>
+                </button>
+            </form>
+
+            <!-- Generated Message Preview Box -->
+            <div id="previewBox" class="hidden mt-7 pt-6 border-t border-slate-200 space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                    <h3 class="text-sm font-bold text-slate-900 flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-4 h-4 text-ev-600"></i>
+                        Viber သို့ ပို့ရန် အသင့်ဖြစ်ပါပြီ
+                    </h3>
+                    <button type="button" id="copyAgainBtn" class="text-xs font-semibold text-ev-700 hover:text-ev-800 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-ev-50 hover:bg-ev-100 transition">
+                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                        ပြန်ကူးမယ်
+                    </button>
+                </div>
+
+                <textarea id="generatedText" readonly rows="9" class="w-full rounded-2xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-800 font-medium leading-relaxed outline-none resize-none"></textarea>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="viber://chat?number=+959777993307" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#7360f2] hover:bg-[#5f4be0] text-white font-semibold shadow-md shadow-[#7360f2]/20 transition">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Viber Chat ဖွင့်၍ Paste ချပို့ရန်</span>
+                    </a>
+                    <a href="tel:09777993307" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold transition">
+                        <i data-lucide="phone" class="w-4 h-4 text-ev-600"></i>
+                        <span>09 777 993 307</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div class="space-y-1.5">
+                <div class="flex items-center justify-center md:justify-start gap-2 text-white font-extrabold text-lg">
+                    <i data-lucide="zap" class="w-5 h-5 text-ev-500 fill-current"></i>
+                    <span>JGL EV Express (YGN ⇄ TGU)</span>
+                </div>
+                <p class="text-xs text-slate-400">Viber Business မှတစ်ဆင့် ခုံနေရာနှင့် ဈေးနှုန်းများကို အချိန်မရွေး မေးမြန်းနိုင်ပါသည်။</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-3">
+                <a href="tel:09777993307" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-white text-sm font-semibold transition">
+                    <i data-lucide="phone" class="w-4 h-4 text-ev-400"></i>
+                    09 777 993 307
+                </a>
+                <a href="viber://chat?number=+959777993307" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#7360f2] hover:bg-[#5f4be0] text-white text-sm font-semibold transition">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    Viber Business
+                </a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-8 pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+            Copyright © 2026 JGL EV Express. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-20 opacity-0 pointer-events-none z-50 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-sm font-semibold border border-slate-700">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-ev-400"></i>
+        <span id="toastMsg">Booking စာသားကို ကူးယူပြီးပါပြီ!</span>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Set default travel date to today
+        const dateInput = document.getElementById('travelDate');
+        if (dateInput) {
+            const today = new Date();
+            const yyyy = today.getFullYear();
+            const mm = String(today.getMonth() + 1).padStart(2, '0');
+            const dd = String(today.getDate()).padStart(2, '0');
+            dateInput.value = `${yyyy}-${mm}-${dd}`;
+        }
+
+        // Helper: Show Toast Notification
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMsg');
+            toastMsg.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Helper: Safe Clipboard Copy using execCommand (iframe friendly)
+        function copyToClipboard(textAreaElement) {
+            textAreaElement.select();
+            textAreaElement.setSelectionRange(0, 99999);
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    showToast('Booking စာသားကို ကူးယူပြီးပါပြီ! Viber မှာ Paste ချပို့နိုင်ပါတယ်။');
+                } else {
+                    showToast('စာသားထုတ်ယူပြီးပါပြီ။ ကျေးဇူးပြု၍ လက်ဖြင့် ကူးယူပါ။');
+                }
+            } catch (err) {
+                showToast('စာသားထုတ်ယူပြီးပါပြီ။ ကျေးဇူးပြု၍ လက်ဖြင့် ကူးယူပါ။');
+            }
+        }
+
+        // One-click pricing selection
+        const serviceTypeSelect = document.getElementById('serviceType');
+        document.querySelectorAll('.select-pricing-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const selectedService = this.getAttribute('data-service');
+                if (serviceTypeSelect && selectedService) {
+                    serviceTypeSelect.value = selectedService;
+                }
+                const bookingSection = document.getElementById('booking');
+                if (bookingSection) {
+                    bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Handle Booking Form Submission
+        const bookingForm = document.getElementById('bookingForm');
+        const previewBox = document.getElementById('previewBox');
+        const generatedText = document.getElementById('generatedText');
+        const copyAgainBtn = document.getElementById('copyAgainBtn');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const route = document.getElementById('route').value;
+            const travelDate = document.getElementById('travelDate').value;
+            const departureTime = document.getElementById('departureTime').value;
+            const serviceType = document.getElementById('serviceType').value;
+            const pax = document.getElementById('pax').value;
+            const township = document.getElementById('township').value.trim();
+            const customerContact = document.getElementById('customerContact').value.trim();
+
+            const message =
+`မင်္ဂလာပါ JGL EV Express (YGN ⇄ TGU) ခင်ဗျာ/ရှင်
+ခရီးစဉ် Booking တင်လိုပါသည်။
+
+• လမ်းကြောင်း: ${route}
+• ရက်စွဲ: ${travelDate}
+• ထွက်ခွာချိန်: ${departureTime}
+• ဝန်ဆောင်မှု/နှုန်းထား: ${serviceType}
+• လူဦးရေ: ${pax} ဦး
+• ကြို/ပို့ မြို့နယ်: ${township}
+• အမည်/ဖုန်း: ${customerContact}
+
+ကျေးဇူးပြု၍ ခုံနေရာနှင့် ကျသင့်ငွေကို အတည်ပြုပေးပါဦး။`;
+
+            generatedText.value = message;
+            previewBox.classList.remove('hidden');
+
+            // Copy to clipboard and scroll to preview
+            copyToClipboard(generatedText);
+            previewBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        copyAgainBtn.addEventListener('click', function() {
+            copyToClipboard(generatedText);
+        });
+    </script>
+</body>
+</html>
